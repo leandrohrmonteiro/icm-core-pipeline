@@ -2,7 +2,7 @@
 
 **Version:** 1.2.0  
 **Status:** Active — Abstract Blueprint  
-**License:** MIT (implied by open source)
+**License:** MIT
 
 ---
 
@@ -178,7 +178,7 @@ See `CONTRIBUTING.md` for the full contribution protocol.
 
 ## License
 
-This is an open-source framework. Use it, clone it, improve it.
+This is an open-source framework. Use it, clone it, improve it. See [LICENSE](LICENSE)
 
 ---
 
