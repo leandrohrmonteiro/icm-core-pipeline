@@ -1,5 +1,5 @@
 ---
-icm_core_version: "1.2.0"
+icm_core_version: "1.3.0"
 lifecycle_status: "abstract-blueprint"
 compatible_stages:
   - "01_discover"
@@ -16,7 +16,7 @@ proposals_dir: "proposals/"
 ---
 # ICM Core Pipeline Framework
 
-This repository acts as the master abstract template for version **1.1.0**.
+This repository acts as the master abstract template for version **1.3.0**.
 
 ## Purpose
 

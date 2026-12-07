@@ -16,17 +16,18 @@ When a child project discovers something during execution that could improve the
 
 | # | Proposal ID | Project | Date | Category | Version Merged | Title |
 |---|-------------|---------|------|----------|----------------|-------|
-| — | — | — | — | — | — | _No contributions yet. The first child project will make history._ |
+| 1 | PROP-2026-001 | memory-upgrade-llm | 2026-07-04 | error-handling | 1.3.0 | Context Window Overflow Recovery Protocol (conditional) |
+| 2 | PROP-2026-002 | memory-upgrade-llm | 2026-07-04 | new-feature | 1.3.0 | Git-Commit-Triggered Memory Consolidation System (conditional: mechanism only) |
 
 ## Contribution Statistics
 
 | Metric | Count |
 |--------|-------|
-| Total proposals received | 0 |
-| Total accepted | 0 |
+| Total proposals received | 2 |
+| Total accepted | 2 (both conditional) |
 | Total deferred | 0 |
 | Total rejected | 0 |
-| Unique contributing projects | 0 |
+| Unique contributing projects | 1 |
 
 ## Proposals Directory
 

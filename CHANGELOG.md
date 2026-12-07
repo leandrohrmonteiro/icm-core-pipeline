@@ -11,6 +11,20 @@ _Gaps discovered during real project implementations. Track issues here before p
 - [ ] No automated proposal reviewer (could be an LLM task)
 - [ ] No cross-project contribution aggregation (trend analysis across child projects)
 
+## [1.3.0] — 2026-07-04 (content merged in PR #1; bookkeeping recorded 2026-12-07)
+
+### Added
+- Context Overflow Recovery Protocol in `_config/rules.md` and Context Overflow Recovery Checklist in `AGENTS.md` (PROP-2026-001, `memory-upgrade-llm`)
+- Memory Consolidation Protocol, `session-summary.md` and archive index references in `AGENTS.md` (PROP-2026-002, `memory-upgrade-llm`; mechanism only, quantified claims not accepted)
+
+### Changed
+- `_config/rules.md`: "Checksum verification" reworded as an integrity check (`git status` + `git diff`)
+- `IDENTITY.md`: version 1.3.0 (the body still said 1.1.0)
+- Both proposals moved from `proposals/pending/` to `proposals/accepted/`, with review notes
+
+### Fixed
+- `CONTRIBUTING.md`: deferred-proposals path had stray characters (`accepted-d暂缓/` → `deferred/`)
+
 ## [1.2.0] — 2026-07-03
 
 ### Added

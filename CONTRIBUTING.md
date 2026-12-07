@@ -109,7 +109,7 @@ The ICM maintainers (human) will evaluate using the criteria in `Review Criteria
 |---------|--------|
 | **Accepted** | Merged into next minor version. Your project credited in `CONTRIBUTIONS.md` and `release_notes/`. |
 | **Conditional** | Merged with modifications. Your project credited. You'll be notified of changes. |
-| **Deferred** | Valid but not priority. Logged in `proposals/accepted-d暂缓/` with rationale. May be revisited. |
+| **Deferred** | Valid but not priority. Logged in `proposals/deferred/` with rationale. May be revisited. |
 | **Rejected** | Not merged. Reason documented in `proposals/rejected/` (anonymized if requested). |
 
 ## Proposal Template

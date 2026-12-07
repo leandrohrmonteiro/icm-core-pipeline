@@ -68,7 +68,7 @@ When an LLM agent detects or recovers from a context window overflow:
 1. **Small commits**: Commit after every logical unit of work (not just at stage end)
 2. **State files**: Write progress to `state.md` files, not just conversation
 3. **Atomic operations**: Don't read multiple large files in one response
-4. **Checksum verification**: After overflow, verify file integrity with `git diff`
+4. **Integrity check**: After overflow, run `git status` and `git diff` to confirm no uncommitted or half-written changes
 
 ### Agent Guidelines
 - If a response feels "long" or you're reading many files, pause and commit

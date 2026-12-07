@@ -1,6 +1,6 @@
 # ICM Core Pipeline Framework
 
-**Version:** 1.2.0  
+**Version:** 1.3.0  
 **Status:** Active — Abstract Blueprint  
 **License:** MIT
 
@@ -146,6 +146,12 @@ This framework is designed for LLM agents as the primary executor. Key principle
 - **Honor checkpoints.** Never advance without human approval.
 
 ## Version History
+
+### [1.3.0] — 2026-07-04 (recorded 2026-12-07)
+
+- **Added:** Context Overflow Recovery Protocol (`_config/rules.md`) and recovery checklist (`AGENTS.md`), from PROP-2026-001
+- **Added:** Memory Consolidation Protocol, session summary and keyword-indexed archive (`AGENTS.md`), from PROP-2026-002 (mechanism only; its figures not accepted)
+- **Fixed:** deferred-proposals path in `CONTRIBUTING.md`; version mismatch in `IDENTITY.md`
 
 ### [1.2.0] — 2026-07-03
 
